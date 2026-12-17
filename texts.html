@@ -1,8 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Texts</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
     <style>
         body {
             font-family: 'Poppins', sans-serif;
@@ -13,51 +16,100 @@
             text-align: center;
             background-color: #f9f9f9;
         }
+
         h1 {
             font-family: 'Playfair Display', serif;
             font-size: 38px;
             margin-bottom: 20px;
         }
+
         .disclaimer {
             font-size: 15px;
             color: #777;
             margin-top: 0;
-            margin-bottom: 30px;
+            margin-bottom: 40px;
         }
-        .text-link-container {
-            max-width: 320px;
+
+        .texts-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            max-width: 800px;
             margin: 0 auto;
         }
-        .text-link-container a {
-            text-decoration: none;
-            color: #007BFF;
-            font-weight: 600;
-            font-size: 19px;
-            display: block;
-            padding: 10px 0;
-        }
-        img {
+
+        .text-entry {
             width: 320px;
+            max-width: 100%;
+        }
+
+        .text-entry img {
+            width: 100%;
             height: 240px;
             object-fit: cover;
-            margin: 30px auto 20px;
             display: block;
             border-radius: 6px;
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
         }
+
+        .text-entry a {
+            text-decoration: none;
+            color: #333;
+        }
+
+        .text-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            font-weight: 600;
+            margin: 15px 0 5px;
+        }
+
+        .date {
+            font-size: 13px;
+            color: #777;
+            margin-top: 5px;
+        }
+
+        .back {
+            margin-top: 50px;
+        }
+
+        .back a {
+            color: #007BFF;
+            text-decoration: none;
+        }
     </style>
 </head>
+
 <body>
+
     <h1>Texts</h1>
     <p class="disclaimer">Views are my own.</p>
 
-   
-    <div class="text-link-container">
-        <a href="one-of-these-other-people.html">Read: One of these other people</a>
+    <div class="texts-container">
+
+        <div class="text-entry">
+            <a href="tethered.html">
+                <img src="IMG_0510.jpeg" alt="Tethered to the Ground">
+                <h2 class="text-title">Tethered to the Ground</h2>
+            </a>
+            <p class="date">17th December 2026</p>
+        </div>
+
+        <div class="text-entry">
+            <a href="one-of-these-other-people.html">
+                <img src="Feen2.jpg" alt="One of these other people">
+                <h2 class="text-title">One of these other people</h2>
+            </a>
+            <p class="date">10th May 2025</p>
+        </div>
+
     </div>
 
-    <img src="Feen2.jpg" alt="Feen image">
+    <p class="back">
+        <a href="index.html">← Back to Main</a>
+    </p>
 
-    <p><a href="index.html">← Back to Main</a></p>
 </body>
 </html>
